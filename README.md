@@ -22,13 +22,13 @@ GTM 策略 ──→ 潜客挖掘 ──→ 冷邮件外联 ──→ CRM 管理
 
 ```bash
 # 安装全部销售技能
-npx skills add skills-repo/sales-professional
+npx skills add skills-repo/sales-professional -g -y
 
 # 或按需安装单个技能
-npx skills add skills-repo/sales-professional@cold-email
-npx skills add skills-repo/sales-professional@crm-automation
-npx skills add skills-repo/sales-professional@lead-generation
-npx skills add skills-repo/sales-professional@gtm-strategy
+npx skills add skills-repo/sales-professional@cold-email -g -y
+npx skills add skills-repo/sales-professional@crm-automation -g -y
+npx skills add skills-repo/sales-professional@lead-generation -g -y
+npx skills add skills-repo/sales-professional@gtm-strategy -g -y
 ```
 
 ## 与本组织其他仓库的关系
