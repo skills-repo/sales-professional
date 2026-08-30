@@ -74,3 +74,7 @@ tags:
 - 主要面向 B2B 场景，B2C 邮件营销不在覆盖范围
 - 不涉及邮件投递率技术配置（SPF/DKIM/DMARC）
 - 不涵盖 Newsletter 或营销自动化（那是营销技能，这是销售技能）
+
+## 相关参考（Playbook）
+
+- 冷邮件结构、回复率杠杆与跟进节奏 → `references/outreach-playbook.md`（L2 方法论：怎么写与怎么跟，不替你生成真实邮件）

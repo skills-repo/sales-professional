@@ -78,3 +78,8 @@ tags:
 - 数据采集合规性：遵守 robots.txt 和各地数据保护法规
 - 不涉及付费广告获客（Google Ads/LinkedIn Ads）
 - 联系方式验证需要第三方工具配合（如 NeverBounce/ZeroBounce）
+
+## 相关参考（Playbook）
+
+- 精准 ICP 与名单挖掘 → `references/outreach-playbook.md`（L2 方法论：精准 ICP 是回复率第一杠杆）
+- 线索来源可归因、ICP 挖掘 → `references/sales-pipeline.md`（L2 方法论：管道健康检查与出海要点）
