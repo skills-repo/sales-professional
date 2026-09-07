@@ -51,7 +51,7 @@ tags:
 1. **目标研究** — LinkedIn/官网/新闻 收集触发事件和个人信息
 2. **价值主张** — 用一句话说清「为什么对方应该回复」
 3. **邮件草拟** — 标题（英文 ≤10 词 / 中文 ≤20 字，具体+利益点，长度以下方「标题公式」示例为准）+ 钩子（个性化）→ 价值 → 微 CTA；正文 ≤120 词
-4. **序列编排** — 扩展序列 Day 0/3/7/14/21（5 次触达 = `references/outreach-playbook.md` §3 的基线 4 触达 + 第 21 天追加一次），首封一律 **Day 0** 起算，逐次切换角度
+4. **序列编排** — 扩展序列 Day 0/3/7/14/21（5 次触达 = [references/outreach-playbook.md](../../references/outreach-playbook.md) §3 的基线 4 触达 + 第 21 天追加一次），首封一律 **Day 0** 起算，逐次切换角度
 5. **测试迭代** — A/B 测试 → 分析 → 改进
 
 ## 标题公式
@@ -79,4 +79,4 @@ tags:
 
 ## 相关参考（Playbook）
 
-- 冷邮件结构、回复率杠杆与跟进节奏 → `references/outreach-playbook.md`（L2 方法论：怎么写与怎么跟，不替你生成真实邮件）
+- 冷邮件结构、回复率杠杆与跟进节奏 → [references/outreach-playbook.md](../../references/outreach-playbook.md)（L2 方法论：怎么写与怎么跟，不替你生成真实邮件）

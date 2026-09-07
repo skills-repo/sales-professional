@@ -81,5 +81,5 @@ tags:
 
 ## 相关参考（Playbook）
 
-- 精准 ICP 与名单挖掘 → `references/outreach-playbook.md`（L2 方法论：精准 ICP 是回复率第一杠杆）
-- 线索来源可归因、ICP 挖掘 → `references/sales-pipeline.md`（L2 方法论：管道健康检查与出海要点）
+- 精准 ICP 与名单挖掘 → [references/outreach-playbook.md](../../references/outreach-playbook.md)（L2 方法论：精准 ICP 是回复率第一杠杆）
+- 线索来源可归因、ICP 挖掘 → [references/sales-pipeline.md](../../references/sales-pipeline.md)（L2 方法论：管道健康检查与出海要点）

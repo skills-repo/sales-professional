@@ -79,5 +79,5 @@ tags:
 
 ## 相关参考（Playbook）
 
-- 跟进节奏自动化、CRM 打点与停滞商机处理 → `references/outreach-playbook.md`（L2 方法论：跟进节奏与发送前清单）
-- 管道阶段定义、停滞商机自动跟进触发 → `references/sales-pipeline.md`（L2 方法论：管道阶段与 GTM 决策）
+- 跟进节奏自动化、CRM 打点与停滞商机处理 → [references/outreach-playbook.md](../../references/outreach-playbook.md)（L2 方法论：跟进节奏与发送前清单）
+- 管道阶段定义、停滞商机自动跟进触发 → [references/sales-pipeline.md](../../references/sales-pipeline.md)（L2 方法论：管道阶段与 GTM 决策）

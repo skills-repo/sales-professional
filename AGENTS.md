@@ -6,10 +6,10 @@
 
 | 环节 | 技能 | 文件 | 用途 |
 |------|------|------|------|
-| 策略 | gtm-strategy | `skills/gtm-strategy/SKILL.md` | 市场进入策略：定位、定价、渠道选择 |
-| 获客 | lead-generation | `skills/lead-generation/SKILL.md` | 潜客挖掘：信号识别、列表建设、评分排序 |
-| 外联 | cold-email | `skills/cold-email/SKILL.md` | 冷启动邮件：标题/序列/A/B 测试 |
-| 管理 | crm-automation | `skills/crm-automation/SKILL.md` | CRM 自动化：管道管理、工作流、报表 |
+| 策略 | gtm-strategy | [skills/gtm-strategy/SKILL.md](skills/gtm-strategy/SKILL.md) | 市场进入策略：定位、定价、渠道选择 |
+| 获客 | lead-generation | [skills/lead-generation/SKILL.md](skills/lead-generation/SKILL.md) | 潜客挖掘：信号识别、列表建设、评分排序 |
+| 外联 | cold-email | [skills/cold-email/SKILL.md](skills/cold-email/SKILL.md) | 冷启动邮件：标题/序列/A/B 测试 |
+| 管理 | crm-automation | [skills/crm-automation/SKILL.md](skills/crm-automation/SKILL.md) | CRM 自动化：管道管理、工作流、报表 |
 
 ## 使用场景
 

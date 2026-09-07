@@ -80,4 +80,4 @@ tags:
 
 ## 相关参考（Playbook）
 
-- 管道阶段定义、GTM 决策树与出海要点 → `references/sales-pipeline.md`（L2 方法论：怎么判断与决策，不写具体操作细节）
+- 管道阶段定义、GTM 决策树与出海要点 → [references/sales-pipeline.md](../../references/sales-pipeline.md)（L2 方法论：怎么判断与决策，不写具体操作细节）

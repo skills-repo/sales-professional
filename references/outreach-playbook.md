@@ -35,7 +35,7 @@
 
 **计数口径（必须统一）**：本库一律按「触达」计数，首封算第 1 次触达。基线共 4 次触达，因此**不存在"第 4 次跟进"**——引用数字前先确认单位是「触达」还是「跟进」。
 
-**扩展变体**：需要更长序列时用 5 次触达（基线 + 第 21 天再一次最后触达），见 `skills/cold-email/`。扩展只允许在尾部追加触达，**不改首封起算点（第 0 天）**，否则两套节奏无法对齐复盘数据。
+**扩展变体**：需要更长序列时用 5 次触达（基线 + 第 21 天再一次最后触达），见 [skills/cold-email/](../skills/cold-email/SKILL.md)。扩展只允许在尾部追加触达，**不改首封起算点（第 0 天）**，否则两套节奏无法对齐复盘数据。
 
 ## 4. 发送前检查清单
 
@@ -57,8 +57,8 @@
 
 本 playbook 是 **L2 方法论**（冷邮件结构 / 回复率杠杆 / 跟进节奏 / 发送前清单），只解决"怎么写与怎么跟"的原则，不替你生成真实邮件或配置自动化。要产出具体资产，调对应 **L3 子技能**：
 
-- 冷邮件正文与主题行写作 → `skills/cold-email/`（`cold-email` 子技能，覆盖开场 / 主题行 / 跟进）
-- 跟进节奏自动化、CRM 打点 → `skills/crm-automation/`（`crm-automation` 子技能，覆盖流程 / 漏斗 / 跟进自动化）
-- 精准 ICP 与名单挖掘 → `skills/lead-generation/`（`lead-generation` 子技能，覆盖线索 / ICP / 优先级 / 名单）
+- 冷邮件正文与主题行写作 → [skills/cold-email/](../skills/cold-email/SKILL.md)（`cold-email` 子技能，覆盖开场 / 主题行 / 跟进）
+- 跟进节奏自动化、CRM 打点 → [skills/crm-automation/](../skills/crm-automation/SKILL.md)（`crm-automation` 子技能，覆盖流程 / 漏斗 / 跟进自动化）
+- 精准 ICP 与名单挖掘 → [skills/lead-generation/](../skills/lead-generation/SKILL.md)（`lead-generation` 子技能，覆盖线索 / ICP / 优先级 / 名单）
 
 > 层次边界：本文档给"结构与原则"，不生成真实邮件或配置自动化——那是 `skills/` 的职责。按本 playbook 定稿结构后，用 `cold-email` 产出具体信件。

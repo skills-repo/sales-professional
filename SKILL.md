@@ -32,12 +32,12 @@ metadata:
 
 | 任务 | 读取 / 调用 | 关键词（grep 线索） |
 |------|------------|---------------------|
-| 销售管道与 GTM 决策 | `references/sales-pipeline.md` | 管道, GTM, 阶段, 转化, 出海, 定价 |
-| 外联与跟进 playbook | `references/outreach-playbook.md` | 冷邮件, 外联, 跟进, 回复率, 模板 |
-| 冷邮件（细粒度调用） | `skills/cold-email/SKILL.md` | 冷邮件, 开场, 主题行, 跟进 |
-| 线索生成（细粒度调用） | `skills/lead-generation/SKILL.md` | 线索, ICP, 挖掘, 优先级, 名单 |
-| GTM 策略（细粒度调用） | `skills/gtm-strategy/SKILL.md` | GTM, 上市, 渠道, 定价, 定位 |
-| CRM 自动化（细粒度调用） | `skills/crm-automation/SKILL.md` | CRM, 自动化, 流程, 跟进, 漏斗 |
+| 销售管道与 GTM 决策 | [references/sales-pipeline.md](references/sales-pipeline.md) | 管道, GTM, 阶段, 转化, 出海, 定价 |
+| 外联与跟进 playbook | [references/outreach-playbook.md](references/outreach-playbook.md) | 冷邮件, 外联, 跟进, 回复率, 模板 |
+| 冷邮件（细粒度调用） | [skills/cold-email/SKILL.md](skills/cold-email/SKILL.md) | 冷邮件, 开场, 主题行, 跟进 |
+| 线索生成（细粒度调用） | [skills/lead-generation/SKILL.md](skills/lead-generation/SKILL.md) | 线索, ICP, 挖掘, 优先级, 名单 |
+| GTM 策略（细粒度调用） | [skills/gtm-strategy/SKILL.md](skills/gtm-strategy/SKILL.md) | GTM, 上市, 渠道, 定价, 定位 |
+| CRM 自动化（细粒度调用） | [skills/crm-automation/SKILL.md](skills/crm-automation/SKILL.md) | CRM, 自动化, 流程, 跟进, 漏斗 |
 
 > 路由规则：先判断任务属于「管道策略 / 外联执行」哪类方法论 → 读 `references/`；要产出具体邮件或名单 → 直接调 `skills/` 对应子技能。
 
@@ -45,7 +45,7 @@ metadata:
 
 1. **先 ICP 后广撒网**：清楚理想客户画像，再决定去哪找、怎么说。
 2. **价值前置**：冷邮件讲"对你有什么用"，不讲"我是谁"。
-3. **系统化跟进**：多数正向回复出现在第 2-4 次**触达**（基线节奏 = 首封 + 3 次跟进，见 `references/outreach-playbook.md` §3），漏跟进=漏收入。
+3. **系统化跟进**：多数正向回复出现在第 2-4 次**触达**（基线节奏 = 首封 + 3 次跟进，见 [references/outreach-playbook.md](references/outreach-playbook.md) §3），漏跟进=漏收入。
 4. **用自动化守纪律**：CRM 自动提醒与分发，避免人为遗漏。
 5. **渐进式加载**：先读路由表与对应 `references/`，再动手；不凭记忆写销售信。
 6. **明确边界**：报价与承诺由人拍板，本技能出方法与模板，不替代商务判断。
